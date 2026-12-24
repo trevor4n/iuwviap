@@ -8,7 +8,7 @@ These are the working VM definitions and notes from getting a motherboard's Inte
 
 The graphics card and its HDMI audio passed through without trouble. The onboard audio did not. Windows booted with NVIDIA sound and no Intel sound.
 
-The reason is in the device map. The audio controller shares its group with three other chipset functions, and the VM has to be handed a set of them in a shape Windows accepts.
+The device map shows what makes it harder. The audio controller shares its group with three other chipset functions.
 
 ```
 IOMMU group 13:  [8086:4385] 00:1f.0 ISA bridge
